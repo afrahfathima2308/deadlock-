@@ -14,8 +14,9 @@ An interactive web-based simulator for deadlock detection using the Banker's Alg
    streamlit run app.py
    ```
 
-3. **Open your browser** to `http://localhost:8501`
+3. ## Live Demo
 
+Check out the live app here: [Deadlock Simulator](https://deadlock-bmmu.onrender.com/))
 ## ✨ Features
 
 - **Interactive Configuration**: Set number of processes and resources
